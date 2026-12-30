@@ -44,6 +44,7 @@ theme:
 
 nav:
   - Inicio: index.md
+  - Repositorios: repositorios.md
   - Tutoriales:
       - tutoriales/index.md
       - Git y GitHub:
@@ -55,8 +56,10 @@ nav:
           - 1. Instalar Ubuntu 20.04: tutoriales/ros1/ubuntu20.md
           - 2. Instalar ROS Noetic: tutoriales/ros1/instalar-noetic.md
           - 3. ROS en varios ordenadores: tutoriales/ros1/red.md
-          - 4. Stack de navegación: tutoriales/ros1/navegacion.md
-          - 5. Cámara RealSense: tutoriales/ros1/realsense.md
+          - 4. Entender tf: tutoriales/ros1/tf.md
+          - 5. Stack de navegación: tutoriales/ros1/navegacion.md
+          - 6. Cámara RealSense: tutoriales/ros1/realsense.md
+          - 7. Rosbags: tutoriales/ros1/rosbags.md
       - "ROS 2 · Ubuntu 24.04 + Jazzy":
           - tutoriales/ros2/index.md
           - 1. Instalar Ubuntu 24.04: tutoriales/ros2/ubuntu24.md

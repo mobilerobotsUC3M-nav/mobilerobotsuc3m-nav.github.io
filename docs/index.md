@@ -33,10 +33,12 @@ documentación de los robots del grupo. Usa el menú de la izquierda para movert
     |---|---|
     | `mobilerobotsuc3m-nav.github.io` | Esta web. Si ves un error, ¡propón el cambio! |
     | `plantilla-tfg` | La plantilla a partir de la que se crean los repos de TFG |
+    | `ejemplos-ros1` | Paquetes de ejemplo listos para usar: cámara, personas, objetos, navegación, rosbags |
     | `tfg-AAAA-apellido-tema` | Un repositorio por cada TFG (por ejemplo `tfg-2026-garcia-path-planning`) |
     | repos temáticos | Código reutilizable del grupo (`nav-…`, `vision-…`), limpio y documentado |
 
-    Cada repo de TFG sigue la misma estructura base:
+    Más detalles en [Repositorios del grupo](repositorios.md). Cada repo de TFG sigue la misma
+    estructura base:
 
     ```text
     tfg-2026-garcia-path-planning/

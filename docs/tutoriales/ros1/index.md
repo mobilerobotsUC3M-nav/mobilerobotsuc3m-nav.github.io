@@ -12,7 +12,9 @@ Síguelos en este orden:
 1. [Instalar Ubuntu 20.04 junto a Windows](ubuntu20.md): si tu ordenador tiene Windows.
 2. [Instalar ROS Noetic](instalar-noetic.md): instalación, espacio de trabajo `catkin_ws` y primer nodo.
 3. [ROS en varios ordenadores](red.md): `ROS_MASTER_URI`, `ROS_IP`, hosts y SSH, para conectarte a un robot.
-4. [Stack de navegación](navegacion.md): mapas, localización y `move_base`, en simulación.
-5. [Cámara RealSense](realsense.md): la cámara de profundidad en Python y en ROS 1.
+4. [Entender tf](tf.md): los sistemas de coordenadas del robot, cómo añadir un sensor y cómo usar tf en Python.
+5. [Stack de navegación](navegacion.md): mapas, localización y `move_base`, en simulación.
+6. [Cámara RealSense](realsense.md): la cámara de profundidad en Python y en ROS 1.
+7. [Rosbags](rosbags.md): grabar en el robot, reproducir en casa y sacar los datos a CSV o imágenes.
 
 Después, mira la página de [tu robot](../../robots/index.md).

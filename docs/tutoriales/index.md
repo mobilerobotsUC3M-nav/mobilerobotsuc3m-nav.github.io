@@ -29,8 +29,10 @@ dos son **independientes**: cada uno usa su propia versión de Ubuntu y de ROS, 
 | 1 | [Instalar Ubuntu 20.04 junto a Windows](ros1/ubuntu20.md) | 1–2 h |
 | 2 | [Instalar ROS Noetic](ros1/instalar-noetic.md) | 1 h |
 | 3 | [ROS en varios ordenadores](ros1/red.md) | 45 min |
-| 4 | [Stack de navegación](ros1/navegacion.md) | 2–3 h |
-| 5 | [Cámara RealSense](ros1/realsense.md) | 1–2 h |
+| 4 | [Entender tf: sistemas de coordenadas](ros1/tf.md) | 1 h |
+| 5 | [Stack de navegación](ros1/navegacion.md) | 2–3 h |
+| 6 | [Cámara RealSense](ros1/realsense.md) | 1–2 h |
+| 7 | [Rosbags: grabar en el robot y trabajar en casa](ros1/rosbags.md) | 1 h |
 
 ## Bloque ROS 2: Ubuntu 24.04 + Jazzy
 
